@@ -1,7 +1,7 @@
 {
     "leetcode": {
         "easy": 63,
-        "hard": 8,
+        "hard": 9,
         "medium": 50,
         "shas": {
             "0454-4sum-ii": {
@@ -10,7 +10,7 @@
                 "difficulty": "medium"
             },
             "README.md": {
-                "": "706900972a84fb042e4c832311bbbe7faecef797"
+                "": "aada3efd246d945c51675de9dc4aa89033d4bea9"
             },
             "0242-valid-anagram": {
                 "0242-valid-anagram.py": "b3be409248904d39d95c98fb620084a13abd7bcc",
@@ -614,8 +614,13 @@
                 "0190-reverse-bits.py": "25738357c1188b635b5fde988ae5630ab3934764",
                 "README.md": "b3b820e88103293f601453b1718674e804b2572d",
                 "difficulty": "easy"
+            },
+            "4147-sum-of-subarray-extremum-ratios-ii": {
+                "4147-sum-of-subarray-extremum-ratios-ii.py": "a0991f78662bffd51e236570b0c8ca2bae699004",
+                "README.md": "9c558e357c41674e39880abb6c3209e539de42e2",
+                "difficulty": "hard"
             }
         },
-        "solved": 121
+        "solved": 122
     }
 }
