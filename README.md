@@ -130,6 +130,7 @@ The solution index below is generated from the folder structure by `sync_stats.p
 ## Stack and Monotonic Stack
 | Problem |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/BibinSanju/LeetCode/tree/master/Stack%20and%20Monotonic%20Stack/2104-sum-of-subarray-ranges) |
 ## Binary Search
 | Problem |
 | ------- |
