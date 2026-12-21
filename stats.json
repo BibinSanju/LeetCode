@@ -1,7 +1,7 @@
 {
     "leetcode": {
         "easy": 63,
-        "hard": 9,
+        "hard": 10,
         "medium": 51,
         "shas": {
             "0454-4sum-ii": {
@@ -10,7 +10,7 @@
                 "difficulty": "medium"
             },
             "README.md": {
-                "": "96091421ebf32a49418f3873472524576a57c11c"
+                "": "5ea1a68235b5c944d4c98d3eb7e4877730c695a0"
             },
             "0242-valid-anagram": {
                 "0242-valid-anagram.py": "b3be409248904d39d95c98fb620084a13abd7bcc",
@@ -624,8 +624,13 @@
                 "2104-sum-of-subarray-ranges.py": "f7dc62f7719819532195c68c0c54cbb064d7c2c9",
                 "README.md": "6053a6e27065a01f611b26ba2e3322bd9734781c",
                 "difficulty": "medium"
+            },
+            "2060-check-if-an-original-string-exists-given-two-encoded-strings": {
+                "2060-check-if-an-original-string-exists-given-two-encoded-strings.py": "df638966743f54629e5ea4ecf08dc002c2090081",
+                "README.md": "9c558e357c41674e39880abb6c3209e539de42e2",
+                "difficulty": "hard"
             }
         },
-        "solved": 123
+        "solved": 124
     }
 }
