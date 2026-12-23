@@ -1,7 +1,7 @@
 {
     "leetcode": {
         "easy": 64,
-        "hard": 10,
+        "hard": 11,
         "medium": 51,
         "shas": {
             "0454-4sum-ii": {
@@ -10,7 +10,7 @@
                 "difficulty": "medium"
             },
             "README.md": {
-                "": "744f03c6bf879eef742d1e45cc4c481306404687"
+                "": "83236fd7d5dce71016f6d710f0917bca20e46101"
             },
             "0242-valid-anagram": {
                 "0242-valid-anagram.py": "b3be409248904d39d95c98fb620084a13abd7bcc",
@@ -634,8 +634,13 @@
                 "3545-minimum-deletions-for-at-most-k-distinct-characters.py": "41e9fa8d30115b645715924d5fe10595692d87ce",
                 "README.md": "9c558e357c41674e39880abb6c3209e539de42e2",
                 "difficulty": "easy"
+            },
+            "2262-total-appeal-of-a-string": {
+                "2262-total-appeal-of-a-string.py": "15f553207db1b188addc5576853f25123e96d21e",
+                "README.md": "9c558e357c41674e39880abb6c3209e539de42e2",
+                "difficulty": "hard"
             }
         },
-        "solved": 125
+        "solved": 126
     }
 }

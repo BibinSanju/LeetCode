@@ -214,6 +214,7 @@ The solution index below is generated from the folder structure by `sync_stats.p
 | [0518-coin-change-ii](https://github.com/BibinSanju/LeetCode/tree/master/Dynamic%20Programming/0518-coin-change-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/BibinSanju/LeetCode/tree/master/Dynamic%20Programming/0746-min-cost-climbing-stairs) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/BibinSanju/LeetCode/tree/master/Dynamic%20Programming/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/BibinSanju/LeetCode/tree/master/Dynamic%20Programming/2262-total-appeal-of-a-string) |
 | [4050-minimum-days-to-score-exactly-n-points](https://github.com/BibinSanju/LeetCode/tree/master/Dynamic%20Programming/4050-minimum-days-to-score-exactly-n-points) |
 ## Game Theory
 | Problem |
