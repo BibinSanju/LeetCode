@@ -2,7 +2,7 @@
     "leetcode": {
         "easy": 64,
         "hard": 11,
-        "medium": 51,
+        "medium": 52,
         "shas": {
             "0454-4sum-ii": {
                 "0454-4sum-ii.py": "691cf98536cf1021f6e08976d4ab11a7ad984c71",
@@ -10,7 +10,7 @@
                 "difficulty": "medium"
             },
             "README.md": {
-                "": "83236fd7d5dce71016f6d710f0917bca20e46101"
+                "": "205a962cc1a623ec6774ba48ab8193ad0a9b8a13"
             },
             "0242-valid-anagram": {
                 "0242-valid-anagram.py": "b3be409248904d39d95c98fb620084a13abd7bcc",
@@ -639,8 +639,13 @@
                 "2262-total-appeal-of-a-string.py": "15f553207db1b188addc5576853f25123e96d21e",
                 "README.md": "9c558e357c41674e39880abb6c3209e539de42e2",
                 "difficulty": "hard"
+            },
+            "0319-bulb-switcher": {
+                "0319-bulb-switcher.py": "ffbb16cdf595102328988fda084e6458747e58ed",
+                "README.md": "69bdf70dd9dfc339e16fbf616cb6df6e81569427",
+                "difficulty": "medium"
             }
         },
-        "solved": 126
+        "solved": 127
     }
 }
