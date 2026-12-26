@@ -83,6 +83,7 @@ The solution index below is generated from the folder structure by `sync_stats.p
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/BibinSanju/LeetCode/tree/master/Hash%20Map%20and%20Frequency/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/BibinSanju/LeetCode/tree/master/Hash%20Map%20and%20Frequency/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/BibinSanju/LeetCode/tree/master/Hash%20Map%20and%20Frequency/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/BibinSanju/LeetCode/tree/master/Hash%20Map%20and%20Frequency/3842-toggle-light-bulbs) |
 ## Two Pointers
 | Problem |
 | ------- |

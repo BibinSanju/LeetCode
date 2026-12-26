@@ -1,6 +1,6 @@
 {
     "leetcode": {
-        "easy": 64,
+        "easy": 65,
         "hard": 11,
         "medium": 52,
         "shas": {
@@ -10,7 +10,7 @@
                 "difficulty": "medium"
             },
             "README.md": {
-                "": "205a962cc1a623ec6774ba48ab8193ad0a9b8a13"
+                "": "e5dac51c364e4d39470f327dcce9f2334fe8599a"
             },
             "0242-valid-anagram": {
                 "0242-valid-anagram.py": "b3be409248904d39d95c98fb620084a13abd7bcc",
@@ -644,8 +644,13 @@
                 "0319-bulb-switcher.py": "ffbb16cdf595102328988fda084e6458747e58ed",
                 "README.md": "69bdf70dd9dfc339e16fbf616cb6df6e81569427",
                 "difficulty": "medium"
+            },
+            "3842-toggle-light-bulbs": {
+                "3842-toggle-light-bulbs.py": "fd085f89aef21ac91ac79938a2d5158b6b42e691",
+                "README.md": "da74579a2cb9b91e8acffe7a6214b58315520714",
+                "difficulty": "easy"
             }
         },
-        "solved": 127
+        "solved": 128
     }
 }
